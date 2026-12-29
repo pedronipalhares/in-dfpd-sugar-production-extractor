@@ -2,7 +2,7 @@
 
 Reconstruct India’s monthly sugar production as it appeared in successive bulletins. Review coverage and acquisition flags before using a vintage.
 
-**Energy and biofuels** · Python 3.11 · [Portfolio index](https://github.com/pedronipalhares/equity-research-data)
+**Energy and biofuels** · Python 3.11 · [Portfolio index](https://github.com/pedronipalhares/br-slaughter-ibge-extractor/tree/portfolio)
 
 > **Download verified** · The live run produced 3 local file(s) and passed the runner’s output checks. This confirms retrieval at test time. It does not establish that every historical period is complete.
 

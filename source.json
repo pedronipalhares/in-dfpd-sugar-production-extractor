@@ -1,0 +1,24 @@
+{
+  "name": "India · DFPD sugar production",
+  "hosts": [
+    "dfpd.gov.in"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "in_dfpd_sugar_production",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "IN_DFPD_SUGAR_PRODUCTION_ACQUISITION_STATUS.csv",
+          "IN_DFPD_SUGAR_PRODUCTION_COVERAGE.csv",
+          "IN_DFPD_SUGAR_PRODUCTION_MONTHLY_VINTAGES.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
